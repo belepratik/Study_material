@@ -1,0 +1,11 @@
+Table info
+
+Sno  age  location  sal
+1    21    pune      2k
+2    -     indore    4k
+3    22      -       3k
+4    25    Ban       2k
+
+
+So here when we query the info table the placeholder which is missing will give null
+can you give me query so that when querying the missing place should come like -

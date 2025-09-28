@@ -1,0 +1,7 @@
+package STRUCTURAL_PATTERN.Adapter;
+
+import java.util.List;
+
+public interface DatabaseDataConverter {
+    public List<DisplayData3rdParty> convertData(List<DatabaseData> databaseDataList);
+}

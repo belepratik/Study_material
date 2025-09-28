@@ -1,0 +1,91 @@
+package Functional_prog;
+
+public class ex02 {
+    //Lamda Expression
+    //type 1
+
+    //nomally we write like this
+    public void myName(){
+        System.out.println("Pratik");
+    }
+
+    //step 1
+    public void(){
+        System.out.println("Pratik");
+    }
+
+    //step 2
+    void(){
+        System.out.println("Pratik");
+    }
+
+    //step 3
+    (){
+        System.out.println("Pratik");
+    }
+
+    //step 4 final
+    () -> System.out.println("Pratik");
+
+
+    //Type 2
+
+    //nomally we write like this
+    public void add(int a, int b){
+        System.out.println(a+b);
+    }
+
+    //step 1
+    public void(int a, int b){
+        System.out.println(a+b);
+    }
+
+    //step 2
+    void(int a, int b){
+        System.out.println(a+b);
+    }
+
+    //step 3
+    (int a, int b){
+        System.out.println(a+b);
+    }
+
+    //step 4
+    (int a, int b) -> System.out.println(a+b);
+
+    //Type 5 final
+    (a, b) -> System.out.println(a+b);
+
+
+    //Type 3
+    //nomally we write like this
+    public int length(String s){
+        return s.length();
+    }
+
+    //step 1
+    public int(String s){
+        return s.length();
+    }
+
+    //step 2
+    int(String s){
+        return s.length();
+    }
+
+    //step 3
+    (String s){
+        return s.length();
+    }
+
+    //step 4
+    (String s) -> s.length();
+
+    //Type 5 final
+    (s) -> s.length();
+
+
+}
+
+
+
